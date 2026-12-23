@@ -5,16 +5,20 @@ campaigns = [
     {"channel": 'affiliate', "spend":200, "revenue": 900},
 ]
 
-
+#calculate individual rows
 for row in campaigns:
     if row["spend"] == 0:
         print (row["channel"], "no spend, ROAS not defined")
     else:
         roas = row["revenue"] / row["spend"]
         print(row["channel"], roas)
-total_spend = 0        
+#calc profit, total spend and total revenue        
+total_spend = 0
+total_revenue = 0     
 for row in campaigns:
     profit = row["revenue"] - row["spend"]
     total_spend = total_spend + row["spend"]
+    total_revenue = total_revenue + row["revenue"]
     print(row["channel"], profit)
 print("total spend", total_spend)
+print("total revenue", total_revenue)
