@@ -22,3 +22,4 @@ for row in campaigns:
     print(row["channel"], profit)
 print("total spend", total_spend)
 print("total revenue", total_revenue)
+print("overall ROAS", total_revenue / total_spend)
